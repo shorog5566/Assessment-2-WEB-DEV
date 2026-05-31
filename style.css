@@ -1,0 +1,190 @@
+/* ==========================================================================
+   HEALTHY LIVING PROJECT - GLOBAL STYLES (CSS)
+   ========================================================================== */
+
+/* Resetting default browser margins and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   NAVIGATION BAR STYLING (Requirement: Clear Navigational Decisions)
+   ========================================================================== */
+nav {
+    background-color: #2c3e50;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav .logo {
+    color: #2ecc71;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* Hover and Active state effects for navigation links */
+nav ul li a:hover, nav ul li a.active {
+    color: #2ecc71;
+}
+
+/* ==========================================================================
+   HERO BANNER STYLING
+   ========================================================================== */
+.hero-section {
+    background-color: #2ecc71;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-section h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero-section p {
+    font-size: 18px;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+/* ==========================================================================
+   MAIN CONTENT AREA & CONTAINERS
+   ========================================================================== */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.intro-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.intro-box h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+.intro-box p {
+    color: #555;
+    margin-bottom: 25px;
+    font-size: 16px;
+    text-align: justify;
+}
+
+/* Media Asset Image Styling (Responsive and clean layout) */
+.main-img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-top: 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* ==========================================================================
+   CONTACT FORM STYLING
+   ========================================================================== */
+.contact-form {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    border-color: #2ecc71;
+}
+
+.submit-btn {
+    background-color: #2c3e50;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #2ecc71;
+}
+
+/* ==========================================================================
+   FOOTER STYLING
+   ========================================================================== */
+footer {
+    background-color: #2c3e50;
+    color: #bdc3c7;
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    font-size: 14px;
+}
+
+/* Adjust layout space above footer to avoid text overlap */
+body {
+    padding-bottom: 60px;
+}
